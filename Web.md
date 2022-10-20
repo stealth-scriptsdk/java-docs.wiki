@@ -30,7 +30,7 @@ Create a new maven project on your own.
     <repositories>
         <repository>
             <id>github</id>
-            <name>GitHub ScriptSDK Java Core</name>
+            <name>GitHub ScriptSDK Java Web</name>
             <url>https://maven.pkg.github.com/stealth-scriptsdk/java-web</url>
             <releases><enabled>true</enabled></releases>
             <snapshots><enabled>false</enabled></snapshots>
