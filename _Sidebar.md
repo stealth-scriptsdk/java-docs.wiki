@@ -13,9 +13,6 @@
    * [Api](Api)
    * [Web](Web)
    * [Template](Template)
-# API
-   * [Official Methods](Official_Methods)
-   * [Custom Methods](Custom_Methods)
 # FAQ
    * [Error Messages](Error_Messages)
 
