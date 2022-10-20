@@ -13,6 +13,7 @@ Eclipse is a classic Java IDE for java developers.
 # Prerequisites
 
 * [SonarLint Extension](https://marketplace.eclipse.org/content/sonarlint)
+* [Lombok](Lombok)
 
 # Download
 
