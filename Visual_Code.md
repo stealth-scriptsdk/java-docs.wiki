@@ -4,6 +4,7 @@ Visual Code is a free designable texteditor distributed by Microsft. While its n
 
 # Features
 
+* Does not require local admin rights
 * Easy to use
 * Syntax Highlighting
 * Java Compiler has to be installed through extensions
@@ -20,4 +21,4 @@ Visual Code is a free designable texteditor distributed by Microsft. While its n
 
 # Download
 
-* [IDEA IntelliJ](https://www.jetbrains.com/idea/download/#section=windows)
+* [Download Visual Code](https://code.visualstudio.com/)
