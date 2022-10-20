@@ -8,5 +8,5 @@ The packages are written with [IDEA IntelliJ](https://www.jetbrains.com/idea/dow
 # Recommendations
 
 * [IDEA IntelliJ](IDEA_IntelliJ) -> Very easy to use
-* [Visual Code](https://code.visualstudio.com/) -> Easy to use but requires a few steps of prerequisites
+* [Visual Code](Visual_Code)-> Easy to use but requires a few steps of prerequisites
 * [Eclipse][(https://www.eclipse.org/downloads/)] -> Classic IDE with a few prerequisites
