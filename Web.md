@@ -42,6 +42,17 @@ Add this information to your pom.xml file and don´t forget to add your [ local 
 
 Install package through maven written by this [instruction](https://github.com/orgs/stealth-scriptsdk/packages?repo_name=java-core)
 
+# Generate a Rest Client
+
+This example utilize the online editor of swagger. This might result in restrictions of client generation.
+
+1. Open OpenAPI specification and download its content as .json file
+2. Open [Online Editor](https://editor-next.swagger.io/)
+3. Click on File -> Import file and select .json file
+4. Verify that its content looks equal to your own OpenAPI implementation
+5. Click on Generate Client and select language of your choice
+6. Swagger will generate and download an out of the box project implementation of client
+
 # Documentation
 
 * Depending on your personal port settings you can see OpenAPI documentation at http://localhost:8080/openapi
