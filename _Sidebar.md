@@ -17,5 +17,6 @@
    * [Core](Core)
    * [Api](Api)
    * [Web](Web)
+   * [Template](Template)
 # FAQ
 
