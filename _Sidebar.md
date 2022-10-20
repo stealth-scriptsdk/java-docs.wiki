@@ -1,8 +1,8 @@
 # Prerequisites
    * [Java](Java)
    * [IDE](IDE)
-     * [IDEA IntelliJ](IDEA_IntelliJ)
-     * [Visual Code](Visual_Code)
+     * [IDEA IntelliJ](IDEA-IntelliJ)
+     * [Visual Code](Visual-Code)
      * [Eclipse](Eclipse)
    * [Lombok](Lombok)
    * [SonarLint](SonarLint)
