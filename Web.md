@@ -42,6 +42,11 @@ Add this information to your pom.xml file and don´t forget to add your [ local 
 
 Install package through maven written by this [instruction](https://github.com/orgs/stealth-scriptsdk/packages?repo_name=java-core)
 
+# Documentation
+
+* Depending on your personal port settings you can see OpenAPI documentation at http://localhost:8080/openapi
+* Depending on your personal port settings you can see OpenAPI specification at http://localhost:8080/v3/api-docs
+
 # Source
 
 * [Github Repository](https://github.com/stealth-scriptsdk/java-web)
