@@ -1,0 +1,1 @@
+Every package is build with [jdk-17.0.4.1+1](https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.4.1%2B1). Depending on your IDE you either have to download or install it manually.
