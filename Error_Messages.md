@@ -1,5 +1,8 @@
-### Issue
-``` java #001
+
+## Issue 001
+
+### Description 
+``` java 
  de.scriptsdk.core.exceptions.network.SocketClientException: java.net.ConnectException: Connection refused: connect
 ```
 
