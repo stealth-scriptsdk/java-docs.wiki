@@ -1,0 +1,1 @@
+The most simple way of scripting is the usage of our [template](https://github.com/stealth-scriptsdk/java-example). Use the code and extend script.java class by our required usecase.
