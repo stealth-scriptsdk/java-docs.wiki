@@ -9,4 +9,4 @@ The packages are written with [IDEA IntelliJ](https://www.jetbrains.com/idea/dow
 
 * [IDEA IntelliJ](IDEA_IntelliJ) -> Very easy to use
 * [Visual Code](Visual_Code)-> Easy to use but requires a few steps of prerequisites
-* [Eclipse][(https://www.eclipse.org/downloads/)] -> Classic IDE with a few prerequisites
+* [Eclipse](Eclipse) -> Classic IDE with most complex prerequisites
