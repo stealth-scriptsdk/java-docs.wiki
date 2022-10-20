@@ -1,6 +1,6 @@
 # Summary
 
-The [Core Package](https://github.com/stealth-scriptsdk/java-web) is a [spring boot](https://spring.io/projects/spring-boot) based implementation of a webservice with full functionality of [ApiPackage](https://github.com/stealth-scriptsdk/java-api). Together with the [OpenAPI initiative](https://www.openapis.org/) it allows developer to implement their own custom clients using the service as man in the middle to communicate through rest api.
+The [Web Package](https://github.com/stealth-scriptsdk/java-web) is a [spring boot](https://spring.io/projects/spring-boot) based implementation of a webservice with full functionality of [ApiPackage](https://github.com/stealth-scriptsdk/java-api). Together with the [OpenAPI initiative](https://www.openapis.org/) it allows developer to implement their own custom clients using the service as man in the middle to communicate through rest api.
 
 In order to start communication, a developer either must generate themself a client in a language of their choice or write their own implementation.
 
