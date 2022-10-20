@@ -55,8 +55,10 @@ This example utilize the online editor of swagger. This might result in restrict
 
 # Documentation
 
-* Depending on your personal port settings you can see OpenAPI documentation at http://localhost:8080/openapi
-* Depending on your personal port settings you can see OpenAPI specification at http://localhost:8080/v3/api-docs
+* OpenAPI documentation http://localhost:8080/openapi
+* OpenAPI specification http://localhost:8080/v3/api-docs
+
+Note: The port dependings on your personal settings.
 
 # Source
 
