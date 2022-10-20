@@ -1,6 +1,7 @@
 # Summary
 
 IDEA IntelliJ is a very known IDE for Java and other web related languages. The scriptsdk in java were developed and tested by using IntelliJ.
+For writing scripts you could use the free community edition.
 
 # Features
 
