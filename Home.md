@@ -1,1 +1,1 @@
-Welcome to the java-docs wiki!
+Welcome to ScriptSDK implementation in Java.
