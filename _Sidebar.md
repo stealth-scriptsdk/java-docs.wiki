@@ -1,18 +1,15 @@
 * Prerequisites
    * [Java](Java)
-   * Lombok
-   * SonarLint
-   * IDE
-   * Maven
-   * Github
+   * [IDE](IDE)
+   * [Lombok](Lombok)
+   * [SonarLint](SonarLint)
+   * [Maven](Maven)
+   * [Github](Github)
+* Development
 * Repositories
-   * Core
-   * Api
-   * Web
-* Build
-   * FatJar
-   * Dependency
-   * Service
-* FAQ
+   * [Core](Core)
+   * [Api](Api)
+   * [Web](Web)
+* [FAQ](FAQ)
 
 
