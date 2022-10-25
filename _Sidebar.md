@@ -12,6 +12,9 @@
    * [Core](Core)
    * [Api](Api)
    * [Web](Web)
+     * [Rest Api](Web-Rest-Api)
+     * [OpenApi](Web-OpenApi)
+     * [Events](Web-Events)
    * [Template](Template)
 # FAQ
    * [Error Messages](Error-Messages)
