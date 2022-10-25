@@ -20,6 +20,7 @@ Any Response always sends a status code.
 * 400 ->
 * 405 -> Wrong command used
 * 415 -> Controller definition seems to be mismatching
+    * This can be mismatching in consuming or producing parameters.
 
 # Commands
 
