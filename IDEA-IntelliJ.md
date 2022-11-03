@@ -1,7 +1,7 @@
 # Summary
 
-IDEA IntelliJ is a very known IDE for Java and other web related languages. The scriptsdk in java were developed and tested by using IntelliJ.
-For writing scripts you could use the free community edition.
+IDEA IntelliJ is a very well-known IDE for Java and other web related languages. The ScriptSDK in java were developed and tested by using IntelliJ.
+For writing scripts, you could use the free community edition.
 
 # Features
 
@@ -9,7 +9,7 @@ For writing scripts you could use the free community edition.
 * Syntax Highlighting
 * Lombok does not have to be installed manually
 * Maven does not have to be installed manually
-* Sonarlint can be installed as Plugin very quick
+* Sonar lint can be installed as Plugin very quick
 
 # Prerequisites
 
