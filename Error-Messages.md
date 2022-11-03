@@ -8,6 +8,6 @@
 
 ### Solution
 
-Seems like there is no instance of stealth running under the passed url and port.
+Seems like there is no instance of stealth running under the passed URL and port.
 
 ***
