@@ -29,7 +29,7 @@ Create a new maven project on your own.
     </repositories>
 ```
 
-Add this information to your pom.xml file and don't forget to add your [ local personal access token](https://github.com/stealth-scriptsdk/java-docs/wiki/Github).
+Add this information to your pom.xml file, and don't forget to add your [ local personal access token](https://github.com/stealth-scriptsdk/java-docs/wiki/Github).
 
 Install package through maven written by this [instruction](https://github.com/orgs/stealth-scriptsdk/packages?repo_name=java-api)
 
