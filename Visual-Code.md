@@ -1,6 +1,6 @@
 # Summary
 
-Visual Code is a free designable texteditor distributed by Microsft. While its not a classic IDE, Visual Code allows to develop software in any possible language (as long as an external compiler is provided).
+Visual Code is a free customizable text editor distributed by Microsoft. While it's not a classic IDE, Visual Code allows developing software in any possible language (as long as an external compiler is provided).
 
 # Features
 
@@ -10,14 +10,14 @@ Visual Code is a free designable texteditor distributed by Microsft. While its n
 * Java Compiler has to be installed through extensions
 * Lombok has to be installed through extensions
 * Maven has to be installed through extensions
-* Sonarlint has to be installed through extensions
+* Sonar lint has to be installed through extensions
 
 # Prerequisites
 
 * [GIT Extension Pack](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
-* [Lombok Exttension](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)
-* [SonarLint Extension](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
+* [Lombok Extension](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)
+* [Sonar Lint Extension](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
 
 # Download
 
